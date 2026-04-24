@@ -1,4 +1,6 @@
-# help-center-article
+# help-center-article (DEPRECATED)
+
+> **Superseded by [`zoho-desk-kb`](../zoho-desk-kb/).** The new skill generalizes across any Desk portal and is built on the shared `zoho-sessions` library. This folder is preserved only so existing references keep working.
 
 Create, update, or trash articles in the Butler Button Zoho Desk Knowledge Base (portal `butlerbutton`, department `veltm-tours-private-limited`) without touching the Zoho UI.
 
